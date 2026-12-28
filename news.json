@@ -1,30 +1,114 @@
 {
  "v": 1,
- "iso": "2026-11-30",
+ "iso": "2026-12-28",
  "date": {
-  "es": "30 de noviembre de 2026",
-  "en": "November 30, 2026",
-  "zh": "2026年11月30日"
+  "es": "28 de diciembre de 2026",
+  "en": "December 28, 2026",
+  "zh": "2026年12月28日"
  },
  "items": [
   {
-   "d": "19 nov 2026",
-   "src": "AIE, vía Drop Site News",
-   "h": "Minas navales dañan petroleros en el estrecho de Ormuz",
-   "b": "La Agencia Internacional de Energía califica la guerra con Irán como la mayor interrupción del comercio de petróleo y gas de la historia.",
-   "fx": "Importadores de energía −4 económico · Tensión +5",
+   "d": "28 dic 2026",
+   "src": "SCMP, Al Jazeera",
+   "h": "Estados Unidos bombardea un astillero naval en La Habana",
+   "b": "Trump afirma que el ataque destruyó instalaciones donde Cuba fabricaba drones de combate. La Habana lo denuncia como una agresión injustificada.",
+   "fx": "Cuba −8 militar · Estados Unidos −3 social · Tensión +9",
+   "hit": [
+    "cu",
+    "us"
+   ],
+   "eff": [
+    [
+     "t",
+     9
+    ],
+    [
+     "m",
+     "cu",
+     -8
+    ],
+    [
+     "s",
+     "us",
+     -3
+    ]
+   ],
+   "en": {
+    "d": "Dec 28, 2026",
+    "src": "SCMP, Al Jazeera",
+    "h": "The United States bombs a naval shipyard in Havana",
+    "b": "Trump says the strike destroyed facilities where Cuba was building attack drones. Havana denounces it as unjustified aggression.",
+    "fx": "Cuba −8 military · United States −3 social · Tension +9"
+   },
+   "zh": {
+    "d": "2026年12月28日",
+    "src": "《南华早报》、半岛电视台",
+    "h": "美国轰炸哈瓦那一处海军造船厂",
+    "b": "特朗普称，此次打击摧毁了古巴制造攻击无人机的设施。哈瓦那谴责这是无理侵略。",
+    "fx": "古巴军事 −8 · 美国社会 −3 · 紧张度 +9"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Cancillería de México, vía Prensa Latina",
+   "h": "México rechaza una intervención militar en Cuba",
+   "b": "Un día antes del bombardeo, el gobierno mexicano pidió diálogo y prometió mantener la ayuda humanitaria a la isla.",
+   "fx": "México +4 social · Cuba +3 social",
+   "hit": [
+    "mx",
+    "cu"
+   ],
+   "eff": [
+    [
+     "s",
+     "mx",
+     4
+    ],
+    [
+     "s",
+     "cu",
+     3
+    ]
+   ],
+   "en": {
+    "d": "Dec 27, 2026",
+    "src": "Mexican Foreign Ministry, via Prensa Latina",
+    "h": "Mexico rejects military intervention in Cuba",
+    "b": "A day before the strike, the Mexican government called for dialogue and promised to keep sending humanitarian aid to the island.",
+    "fx": "Mexico +4 social · Cuba +3 social"
+   },
+   "zh": {
+    "d": "2026年12月27日",
+    "src": "墨西哥外交部，转引自拉美社",
+    "h": "墨西哥反对军事干预古巴",
+    "b": "就在空袭前一天，墨西哥政府呼吁对话，并承诺继续向古巴提供人道主义援助。",
+    "fx": "墨西哥社会 +4 · 古巴社会 +3"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Reuters, vía Global Oil Shock",
+   "h": "Irán dice que cuatro petroleros chocaron con minas en Ormuz",
+   "b": "Otros buques fueron alcanzados por proyectiles en la zona. Teherán no ha respondido a la oferta estadounidense de diálogo directo.",
+   "fx": "Importadores de energía −3 económico · Irán −3 social · Tensión +5",
    "hit": [
     "de",
     "jp",
     "in",
     "cn",
-    "tr"
+    "tr",
+    "ir"
    ],
    "eff": [
     [
      "e",
      "IMP",
-     -4
+     -3
+    ],
+    [
+     "s",
+     "ir",
+     -3
     ],
     [
      "t",
@@ -32,107 +116,78 @@
     ]
    ],
    "en": {
-    "d": "Nov 19, 2026",
-    "src": "IEA, via Drop Site News",
-    "h": "Naval mines damage tankers in the Strait of Hormuz",
-    "b": "The International Energy Agency calls the war with Iran the biggest disruption to the oil and gas trade in history.",
-    "fx": "Energy importers −4 economy · Tension +5"
+    "d": "Dec 27, 2026",
+    "src": "Reuters, via Global Oil Shock",
+    "h": "Iran says four tankers hit mines near Hormuz",
+    "b": "Other ships were struck by projectiles in the area. Tehran has not answered the U.S. offer of direct talks.",
+    "fx": "Energy importers −3 economy · Iran −3 social · Tension +5"
    },
    "zh": {
-    "d": "2026年11月19日",
-    "src": "国际能源署，转引自 Drop Site News",
-    "h": "霍尔木兹海峡水雷炸伤油轮",
-    "b": "国际能源署称，与伊朗的战争是史上对石油和天然气贸易最严重的冲击。",
-    "fx": "能源进口国经济 −4 · 紧张度 +5"
+    "d": "2026年12月27日",
+    "src": "路透社，转引自 Global Oil Shock",
+    "h": "伊朗称四艘油轮在霍尔木兹附近触雷",
+    "b": "该海域还有其他船只被射弹击中。对于美国提出的直接对话，德黑兰尚未回应。",
+    "fx": "能源进口国经济 −3 · 伊朗社会 −3 · 紧张度 +5"
    }
   },
   {
-   "d": "6 al 18 nov 2026",
-   "src": "Reuters, Dow Jones",
-   "h": "El petróleo se desploma por exceso de oferta",
-   "b": "El crudo encadena fuertes caídas por las esperanzas de paz y un mercado con más oferta que demanda.",
-   "fx": "Exportadores −4 económico · Importadores +3 económico",
+   "d": "28 dic 2026",
+   "src": "Reuters y NDTV Profit, vía Eastern Herald",
+   "h": "El petróleo ronda los 91 dólares y cierra un año de fuertes alzas",
+   "b": "El Brent va camino de subir cerca de 48 % en 2026, su mayor avance anual desde 2021.",
+   "fx": "Exportadores +4 económico · Importadores −2 económico",
    "hit": [
-    "de",
-    "jp",
-    "in",
-    "cn",
-    "tr",
     "ru",
     "ir",
     "ng",
     "mx",
-    "br"
+    "br",
+    "de",
+    "jp",
+    "in",
+    "cn",
+    "tr"
    ],
    "eff": [
     [
      "e",
      "EXP",
-     -4
+     4
     ],
     [
      "e",
      "IMP",
-     3
+     -2
     ]
    ],
    "en": {
-    "d": "Nov 6–18, 2026",
-    "src": "Reuters, Dow Jones",
-    "h": "Oil plunges on oversupply",
-    "b": "Crude keeps falling hard on hopes of peace and a market with more supply than demand.",
-    "fx": "Exporters −4 economy · Importers +3 economy"
+    "d": "Dec 28, 2026",
+    "src": "Reuters and NDTV Profit, via Eastern Herald",
+    "h": "Oil hovers near 91 dollars, capping a year of steep gains",
+    "b": "Brent is on track to rise about 48% in 2026, its biggest annual gain since 2021.",
+    "fx": "Exporters +4 economy · Importers −2 economy"
    },
    "zh": {
-    "d": "2026年11月6日至18日",
-    "src": "路透社、道琼斯",
-    "h": "供应过剩，油价暴跌",
-    "b": "和平希望加上供过于求，原油价格接连大幅下挫。",
-    "fx": "出口国经济 −4 · 进口国经济 +3"
+    "d": "2026年12月28日",
+    "src": "路透社、NDTV Profit，转引自 Eastern Herald",
+    "h": "油价徘徊在91美元附近，全年大幅上涨",
+    "b": "布伦特原油2026年有望上涨约48%，创2021年以来最大年度涨幅。",
+    "fx": "出口国经济 +4 · 进口国经济 −2"
    }
   },
   {
-   "d": "10 y 11 nov 2026",
-   "src": "Reuters",
-   "h": "Diálogo de paz a tres bandas en Abu Dabi",
-   "b": "Rusia, Ucrania y Estados Unidos se sientan a negociar una salida a la guerra.",
-   "fx": "Tensión mundial −8",
-   "hit": [],
-   "eff": [
-    [
-     "t",
-     -8
-    ]
-   ],
-   "en": {
-    "d": "Nov 10–11, 2026",
-    "src": "Reuters",
-    "h": "Three-way peace talks in Abu Dhabi",
-    "b": "Russia, Ukraine and the United States sit down to negotiate a way out of the war.",
-    "fx": "Global tension −8"
-   },
-   "zh": {
-    "d": "2026年11月10日至11日",
-    "src": "路透社",
-    "h": "三方和谈在阿布扎比举行",
-    "b": "俄罗斯、乌克兰和美国坐下来，谈判结束战争的出路。",
-    "fx": "全球紧张度 −8"
-   }
-  },
-  {
-   "d": "19 nov 2026",
-   "src": "Reuters",
-   "h": "Ataques con drones golpean la refinación rusa",
-   "b": "Según fuentes del sector, el procesamiento de las refinerías rusas cayó cerca de 45 % desde finales de octubre.",
-   "fx": "Rusia −8 económico, −3 militar · Tensión +3",
+   "d": "26 y 27 dic 2026",
+   "src": "Al Jazeera, AP",
+   "h": "Termina la tregua navideña y vuelven los bombardeos a Ucrania",
+   "b": "Los ataques rusos dejan al menos 13 muertos. Kiev responde contra una planta rusa de componentes para misiles.",
+   "fx": "Rusia −3 militar, −3 social · Tensión +5",
    "hit": [
     "ru"
    ],
    "eff": [
     [
-     "e",
-     "ru",
-     -8
+     "t",
+     5
     ],
     [
      "m",
@@ -140,213 +195,75 @@
      -3
     ],
     [
-     "t",
-     3
+     "s",
+     "ru",
+     -3
     ]
    ],
    "en": {
-    "d": "Nov 19, 2026",
-    "src": "Reuters",
-    "h": "Drone strikes hit Russian refining",
-    "b": "Industry sources say Russian refinery throughput has fallen about 45% since late October.",
-    "fx": "Russia −8 economy, −3 military · Tension +3"
+    "d": "Dec 26–27, 2026",
+    "src": "Al Jazeera, AP",
+    "h": "Christmas truce ends and strikes on Ukraine resume",
+    "b": "Russian attacks leave at least 13 dead. Kyiv hits back at a Russian plant that makes missile components.",
+    "fx": "Russia −3 military, −3 social · Tension +5"
    },
    "zh": {
-    "d": "2026年11月19日",
-    "src": "路透社",
-    "h": "无人机袭击重创俄罗斯炼油业",
-    "b": "业内人士称，自10月底以来，俄罗斯炼油厂加工量下降了约45%。",
-    "fx": "俄罗斯经济 −8、军事 −3 · 紧张度 +3"
+    "d": "2026年12月26日至27日",
+    "src": "半岛电视台、美联社",
+    "h": "圣诞停火结束，乌克兰再遭轰炸",
+    "b": "俄罗斯的袭击造成至少13人死亡。基辅则反击了俄罗斯一家导弹零部件工厂。",
+    "fx": "俄罗斯军事 −3、社会 −3 · 紧张度 +5"
    }
   },
   {
-   "d": "14 nov 2026",
-   "src": "Militarnyi",
-   "h": "Turquía y Catar firman un pacto de defensa mutua",
-   "b": "Ambos países se comprometen a defenderse ante una agresión externa.",
-   "fx": "Turquía +6 militar",
-   "hit": [
-    "tr"
-   ],
-   "eff": [
-    [
-     "m",
-     "tr",
-     6
-    ],
-    [
-     "base",
-     "tr",
-     "m",
-     4
-    ]
-   ],
-   "en": {
-    "d": "Nov 14, 2026",
-    "src": "Militarnyi",
-    "h": "Turkey and Qatar sign a mutual defense pact",
-    "b": "Both countries pledge to defend each other against outside aggression.",
-    "fx": "Turkey +6 military"
-   },
-   "zh": {
-    "d": "2026年11月14日",
-    "src": "Militarnyi",
-    "h": "土耳其与卡塔尔签署共同防御条约",
-    "b": "两国承诺在遭受外部侵略时相互保卫。",
-    "fx": "土耳其军事 +6"
-   }
-  },
-  {
-   "d": "13 nov 2026",
-   "src": "Militarnyi",
-   "h": "Drones no identificados sobrevuelan una base aérea en Reino Unido",
-   "b": "El personal militar estadounidense de la base recibió la orden de ponerse a cubierto.",
-   "fx": "Tensión +4",
-   "hit": [],
-   "eff": [
-    [
-     "t",
-     4
-    ]
-   ],
-   "en": {
-    "d": "Nov 13, 2026",
-    "src": "Militarnyi",
-    "h": "Unidentified drones fly over an air base in the UK",
-    "b": "U.S. military personnel at the base were ordered to take cover.",
-    "fx": "Tension +4"
-   },
-   "zh": {
-    "d": "2026年11月13日",
-    "src": "Militarnyi",
-    "h": "不明无人机飞越英国一处空军基地",
-    "b": "基地内的美军人员接到命令就地隐蔽。",
-    "fx": "紧张度 +4"
-   }
-  },
-  {
-   "d": "14 nov 2026",
-   "src": "Geopolitical Monitor",
-   "h": "Canadá cierra tratados de libre comercio con Asia",
-   "b": "Concluyen las negociaciones con Filipinas y con la ASEAN; la firma se espera en 2027.",
-   "fx": "Todos los países +2 económico",
+   "d": "23 dic 2026",
+   "src": "Fortune",
+   "h": "Washington y Pekín prolongan su tregua comercial",
+   "b": "El acuerdo se extiende hasta el 10 de julio de 2027 y frena nuevas subidas de aranceles.",
+   "fx": "Estados Unidos +3 económico · China +3 económico · Tensión −5",
    "hit": [
     "us",
-    "cn",
-    "ru",
-    "de",
-    "in",
-    "jp",
-    "br",
-    "tr",
-    "au",
-    "ir",
-    "mx",
-    "ng",
-    "cu"
-   ],
-   "eff": [
-    [
-     "e",
-     "ALL",
-     2
-    ]
-   ],
-   "en": {
-    "d": "Nov 14, 2026",
-    "src": "Geopolitical Monitor",
-    "h": "Canada wraps up free trade deals with Asia",
-    "b": "Talks with the Philippines and with ASEAN are concluded; signing is expected in 2027.",
-    "fx": "Every country +2 economy"
-   },
-   "zh": {
-    "d": "2026年11月14日",
-    "src": "Geopolitical Monitor",
-    "h": "加拿大与亚洲达成自由贸易协定",
-    "b": "与菲律宾和东盟的谈判已经结束，预计2027年签署。",
-    "fx": "所有国家经济 +2"
-   }
-  },
-  {
-   "d": "18 nov 2026",
-   "src": "Jerusalem Post, vía FDD",
-   "h": "Escasez de combustible en Irán",
-   "b": "La falta de combustible y la represión complican la vida cotidiana de la población iraní.",
-   "fx": "Irán −8 social, −4 económico",
-   "hit": [
-    "ir"
-   ],
-   "eff": [
-    [
-     "s",
-     "ir",
-     -8
-    ],
-    [
-     "e",
-     "ir",
-     -4
-    ]
-   ],
-   "en": {
-    "d": "Nov 18, 2026",
-    "src": "Jerusalem Post, via FDD",
-    "h": "Fuel shortages in Iran",
-    "b": "Fuel shortages and repression make daily life harder for Iranians.",
-    "fx": "Iran −8 social, −4 economy"
-   },
-   "zh": {
-    "d": "2026年11月18日",
-    "src": "《耶路撒冷邮报》，转引自 FDD",
-    "h": "伊朗燃料短缺",
-    "b": "燃料短缺加上镇压，让伊朗民众的日常生活更加艰难。",
-    "fx": "伊朗社会 −8、经济 −4"
-   }
-  },
-  {
-   "d": "18 nov 2026",
-   "src": "FDD Overnight Brief",
-   "h": "China respalda la distensión en la península coreana",
-   "b": "Según Corea del Sur, Pekín apoya los esfuerzos para bajar la tensión con Corea del Norte.",
-   "fx": "Tensión −3 · China +5 social",
-   "hit": [
     "cn"
    ],
    "eff": [
     [
      "t",
-     -3
+     -5
     ],
     [
-     "s",
+     "e",
+     "us",
+     3
+    ],
+    [
+     "e",
      "cn",
-     5
+     3
     ]
    ],
    "en": {
-    "d": "Nov 18, 2026",
-    "src": "FDD Overnight Brief",
-    "h": "China backs easing tensions on the Korean peninsula",
-    "b": "According to South Korea, Beijing supports efforts to lower tensions with North Korea.",
-    "fx": "Tension −3 · China +5 social"
+    "d": "Dec 23, 2026",
+    "src": "Fortune",
+    "h": "Washington and Beijing extend their trade truce",
+    "b": "The deal now runs until July 10, 2027, and holds off new tariff hikes.",
+    "fx": "United States +3 economy · China +3 economy · Tension −5"
    },
    "zh": {
-    "d": "2026年11月18日",
-    "src": "FDD Overnight Brief",
-    "h": "中国支持朝鲜半岛缓和局势",
-    "b": "据韩国方面称，北京支持缓和与朝鲜紧张关系的努力。",
-    "fx": "紧张度 −3 · 中国社会 +5"
+    "d": "2026年12月23日",
+    "src": "《财富》",
+    "h": "中美延长贸易休战",
+    "b": "协议延长至2027年7月10日，双方暂不加征新关税。",
+    "fx": "美国经济 +3 · 中国经济 +3 · 紧张度 −5"
    }
   },
   {
-   "d": "16 nov 2026",
-   "src": "Techlicious, SCMP",
-   "h": "EE. UU. endurece el control de chips de IA",
-   "b": "Una nueva regla exige licencias para enviar chips y servidores avanzados a Singapur, Malasia, Tailandia, Indonesia y Brasil, para cerrar el acceso remoto de empresas chinas.",
-   "fx": "China −4 militar · Brasil −3 económico · Nexo Silicon deja de venderle a China",
+   "d": "24 dic 2026",
+   "src": "Fortune",
+   "h": "El Congreso de EE. UU. aprueba más controles a los chips para China",
+   "b": "La Cámara de Representantes votó 331 a 0. Según Reuters, Pekín estudia responder con límites a las tierras raras.",
+   "fx": "China −4 militar, −2 económico · Nexo Silicon deja de venderle a China",
    "hit": [
-    "cn",
-    "br"
+    "cn"
    ],
    "eff": [
     [
@@ -356,8 +273,8 @@
     ],
     [
      "e",
-     "br",
-     -3
+     "cn",
+     -2
     ],
     [
      "drop",
@@ -366,33 +283,39 @@
     ]
    ],
    "en": {
-    "d": "Nov 16, 2026",
-    "src": "Techlicious, SCMP",
-    "h": "The U.S. tightens controls on AI chips",
-    "b": "A new rule requires licenses to ship advanced chips and servers to Singapore, Malaysia, Thailand, Indonesia and Brazil, to close off remote access for Chinese companies.",
-    "fx": "China −4 military · Brazil −3 economy · Nexo Silicon stops selling to China"
+    "d": "Dec 24, 2026",
+    "src": "Fortune",
+    "h": "U.S. Congress passes tougher chip controls on China",
+    "b": "The House of Representatives voted 331 to 0. According to Reuters, Beijing is weighing limits on rare earths in response.",
+    "fx": "China −4 military, −2 economy · Nexo Silicon stops selling to China"
    },
    "zh": {
-    "d": "2026年11月16日",
-    "src": "Techlicious、《南华早报》",
-    "h": "美国收紧AI芯片管制",
-    "b": "新规要求向新加坡、马来西亚、泰国、印度尼西亚和巴西出口先进芯片和服务器须获许可，以堵住中国企业的远程访问渠道。",
-    "fx": "中国军事 −4 · 巴西经济 −3 · 奈克索硅业停止向中国供货"
+    "d": "2026年12月24日",
+    "src": "《财富》",
+    "h": "美国国会通过更严格的对华芯片管制",
+    "b": "众议院以331比0表决通过。据路透社报道，北京正考虑以限制稀土出口作为回应。",
+    "fx": "中国军事 −4、经济 −2 · 奈克索硅业停止向中国供货"
    }
   },
   {
-   "d": "13 nov 2026",
-   "src": "SecurityWeek, vía ActuIA",
-   "h": "El Pentágono rebautiza su oficina de IA como «Oficina de Superinteligencia»",
-   "b": "El cambio de nombre refleja la apuesta militar de Estados Unidos por la inteligencia artificial.",
-   "fx": "Estados Unidos +3 militar · Tensión +2",
+   "d": "25 dic 2026",
+   "src": "The Defense Post",
+   "h": "Japón aprueba el mayor presupuesto de defensa de su historia",
+   "b": "El gabinete destina 13.39 billones de yenes, con fondos para inteligencia artificial, submarinos y un misil hipersónico.",
+   "fx": "Japón +6 militar, base militar +3 · Tensión +2",
    "hit": [
-    "us"
+    "jp"
    ],
    "eff": [
     [
      "m",
-     "us",
+     "jp",
+     6
+    ],
+    [
+     "base",
+     "jp",
+     "m",
      3
     ],
     [
@@ -401,61 +324,245 @@
     ]
    ],
    "en": {
-    "d": "Nov 13, 2026",
-    "src": "SecurityWeek, via ActuIA",
-    "h": "The Pentagon renames its AI office the “Super Intelligence Office”",
-    "b": "The new name reflects the U.S. military's big bet on artificial intelligence.",
-    "fx": "United States +3 military · Tension +2"
+    "d": "Dec 25, 2026",
+    "src": "The Defense Post",
+    "h": "Japan approves its largest defense budget ever",
+    "b": "The cabinet sets aside 13.39 trillion yen, with money for artificial intelligence, submarines and a hypersonic missile.",
+    "fx": "Japan +6 military, military base +3 · Tension +2"
    },
    "zh": {
-    "d": "2026年11月13日",
-    "src": "SecurityWeek，转引自 ActuIA",
-    "h": "五角大楼将其AI办公室更名为“超级智能办公室”",
-    "b": "这一更名体现了美国军方对人工智能的重注。",
-    "fx": "美国军事 +3 · 紧张度 +2"
+    "d": "2026年12月25日",
+    "src": "The Defense Post",
+    "h": "日本批准史上最高防卫预算",
+    "b": "内阁拨款13.39万亿日元，用于人工智能、潜艇和高超音速导弹等项目。",
+    "fx": "日本军事 +6、军事基础值 +3 · 紧张度 +2"
    }
   },
   {
-   "d": "15 nov 2026",
-   "src": "Wall Street Journal, vía ActuIA",
-   "h": "Washington prepara una lista de «campeones nacionales» de la IA",
-   "b": "El gobierno estadounidense planea designar a más de dos docenas de empresas como campeonas nacionales de inteligencia artificial.",
-   "fx": "Estados Unidos +3 económico · Empresas de IA más cerca de Washington",
+   "d": "24 dic 2026",
+   "src": "The National",
+   "h": "Turquía empieza a desprenderse de sus misiles rusos S-400",
+   "b": "La medida podría levantar sanciones de Estados Unidos y abrirle la puerta a los cazas F-35.",
+   "fx": "Turquía +5 económico, −2 militar · Rusia −2 social",
    "hit": [
-    "us"
+    "tr",
+    "ru"
+   ],
+   "eff": [
+    [
+     "m",
+     "tr",
+     -2
+    ],
+    [
+     "e",
+     "tr",
+     5
+    ],
+    [
+     "s",
+     "ru",
+     -2
+    ]
+   ],
+   "en": {
+    "d": "Dec 24, 2026",
+    "src": "The National",
+    "h": "Turkey begins giving up its Russian S-400 missiles",
+    "b": "The move could lift U.S. sanctions and open the door to F-35 fighter jets.",
+    "fx": "Turkey +5 economy, −2 military · Russia −2 social"
+   },
+   "zh": {
+    "d": "2026年12月24日",
+    "src": "《国民报》（阿联酋）",
+    "h": "土耳其开始放弃俄制S-400导弹系统",
+    "b": "此举可能促使美国解除制裁，并为购买F-35战机打开大门。",
+    "fx": "土耳其经济 +5、军事 −2 · 俄罗斯社会 −2"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Defence Industry Europe",
+   "h": "Alemania financia un nuevo misil de largo alcance",
+   "b": "Aprobó más de 2200 millones de euros para el Taurus Neo, que supera los 700 kilómetros. Suecia se suma al proyecto.",
+   "fx": "Alemania +5 militar, base militar +2 · Tensión +1",
+   "hit": [
+    "de"
+   ],
+   "eff": [
+    [
+     "m",
+     "de",
+     5
+    ],
+    [
+     "base",
+     "de",
+     "m",
+     2
+    ],
+    [
+     "t",
+     1
+    ]
+   ],
+   "en": {
+    "d": "Dec 27, 2026",
+    "src": "Defence Industry Europe",
+    "h": "Germany funds a new long-range missile",
+    "b": "It approved more than 2.2 billion euros for the Taurus Neo, with a range of over 700 kilometers. Sweden is joining the project.",
+    "fx": "Germany +5 military, military base +2 · Tension +1"
+   },
+   "zh": {
+    "d": "2026年12月27日",
+    "src": "Defence Industry Europe",
+    "h": "德国出资研制新型远程导弹",
+    "b": "德国批准超过22亿欧元用于“金牛座Neo”导弹，射程超过700公里。瑞典也加入了该项目。",
+    "fx": "德国军事 +5、军事基础值 +2 · 紧张度 +1"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Defence Industry Europe",
+   "h": "Australia elige sede para una fábrica de misiles de Lockheed Martin",
+   "b": "La planta de Avalon sería la primera de armas guiadas de la empresa fuera de Estados Unidos. Aún faltan permisos y contratos.",
+   "fx": "Australia +4 militar, +2 económico",
+   "hit": [
+    "au"
+   ],
+   "eff": [
+    [
+     "m",
+     "au",
+     4
+    ],
+    [
+     "e",
+     "au",
+     2
+    ]
+   ],
+   "en": {
+    "d": "Dec 27, 2026",
+    "src": "Defence Industry Europe",
+    "h": "Australia picks a site for a Lockheed Martin missile factory",
+    "b": "The Avalon plant would be the company's first for guided weapons outside the United States. Permits and contracts are still pending.",
+    "fx": "Australia +4 military, +2 economy"
+   },
+   "zh": {
+    "d": "2026年12月27日",
+    "src": "Defence Industry Europe",
+    "h": "澳大利亚为洛克希德·马丁导弹工厂选址",
+    "b": "阿瓦隆工厂将是该公司在美国境外的首座制导武器工厂，目前仍有待审批和签约。",
+    "fx": "澳大利亚军事 +4、经济 +2"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Republic World",
+   "h": "La economía de India crece cerca de 8 %",
+   "b": "El primer ministro Modi destacó el dato en su mensaje de fin de año, pese a las turbulencias mundiales.",
+   "fx": "India +5 económico",
+   "hit": [
+    "in"
    ],
    "eff": [
     [
      "e",
-     "us",
-     3
-    ],
-    [
-     "fav",
-     "nexo",
-     5,
-     "us"
-    ],
-    [
-     "fav",
-     "aurora",
-     5,
-     "us"
+     "in",
+     5
     ]
    ],
    "en": {
-    "d": "Nov 15, 2026",
-    "src": "Wall Street Journal, via ActuIA",
-    "h": "Washington prepares a list of AI “national champions”",
-    "b": "The U.S. government plans to name more than two dozen companies as national champions of artificial intelligence.",
-    "fx": "United States +3 economy · AI companies move closer to Washington"
+    "d": "Dec 27, 2026",
+    "src": "Republic World",
+    "h": "India's economy grows close to 8%",
+    "b": "Prime Minister Modi highlighted the figure in his year-end address, despite global turmoil.",
+    "fx": "India +5 economy"
    },
    "zh": {
-    "d": "2026年11月15日",
-    "src": "《华尔街日报》，转引自 ActuIA",
-    "h": "华盛顿拟定AI“国家冠军”名单",
-    "b": "美国政府计划将二十多家企业列为人工智能国家冠军。",
-    "fx": "美国经济 +3 · AI企业向华盛顿靠拢"
+    "d": "2026年12月27日",
+    "src": "Republic World",
+    "h": "印度经济增长近8%",
+    "b": "尽管全球局势动荡，总理莫迪仍在年终讲话中强调了这一数据。",
+    "fx": "印度经济 +5"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "Vanguard",
+   "h": "El ejército de Nigeria rescata a 80 secuestrados",
+   "b": "Los mandos militares informan también de 19 combatientes abatidos y 12 detenidos en operaciones por todo el país.",
+   "fx": "Nigeria +4 social, +3 militar",
+   "hit": [
+    "ng"
+   ],
+   "eff": [
+    [
+     "m",
+     "ng",
+     3
+    ],
+    [
+     "s",
+     "ng",
+     4
+    ]
+   ],
+   "en": {
+    "d": "Dec 27, 2026",
+    "src": "Vanguard",
+    "h": "Nigeria's army rescues 80 kidnap victims",
+    "b": "Military commanders also report 19 fighters killed and 12 suspects arrested in operations across the country.",
+    "fx": "Nigeria +4 social, +3 military"
+   },
+   "zh": {
+    "d": "2026年12月27日",
+    "src": "《先锋报》（尼日利亚）",
+    "h": "尼日利亚军队解救80名被绑架者",
+    "b": "军方还通报，在全国各地的行动中击毙19名武装分子，逮捕12名嫌疑人。",
+    "fx": "尼日利亚社会 +4、军事 +3"
+   }
+  },
+  {
+   "d": "27 dic 2026",
+   "src": "The Washington Post, The Rio Times",
+   "h": "Brasil y Rusia intercambian presos",
+   "b": "Moscú liberó a una futbolista brasileña de playa y Brasil entregó a un presunto espía ruso detenido desde 2022.",
+   "fx": "Brasil +4 social · Rusia +2 social · Tensión −2",
+   "hit": [
+    "br",
+    "ru"
+   ],
+   "eff": [
+    [
+     "s",
+     "br",
+     4
+    ],
+    [
+     "s",
+     "ru",
+     2
+    ],
+    [
+     "t",
+     -2
+    ]
+   ],
+   "en": {
+    "d": "Dec 27, 2026",
+    "src": "The Washington Post, The Rio Times",
+    "h": "Brazil and Russia swap prisoners",
+    "b": "Moscow freed a Brazilian beach soccer player, and Brazil handed over a suspected Russian spy held since 2022.",
+    "fx": "Brazil +4 social · Russia +2 social · Tension −2"
+   },
+   "zh": {
+    "d": "2026年12月27日",
+    "src": "《华盛顿邮报》、The Rio Times",
+    "h": "巴西与俄罗斯交换囚犯",
+    "b": "莫斯科释放了一名巴西沙滩足球运动员，巴西则交出一名自2022年起被关押的俄罗斯间谍嫌疑人。",
+    "fx": "巴西社会 +4 · 俄罗斯社会 +2 · 紧张度 −2"
    }
   }
  ],
